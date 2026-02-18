@@ -1,16 +1,64 @@
-## Hi there 👋
+# Hi 👋 I'm Aruna
 
-<!--
-**againdika/againdika** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 I’m an **IT / Computing enthusiast** focused on **Edge–Fog–Cloud systems**, **cybersecurity**, and **data-driven decision making**.
 
-Here are some ideas to get you started:
+I enjoy building research-based solutions, writing structured technical reports, and working on real-world technology problems like **smart energy management**, **risk mitigation**, and **secure system design**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- 🔭 Currently working on: **Edge + Fog + Cloud based smart systems**
+- 🌱 Currently learning: **Cybersecurity, risk assessment, and secure design**
+- 📌 Interested in: **Cloud computing, edge intelligence, IoT systems, and incident analysis**
+- 💬 Ask me about:  
+  - Edge–Fog–Cloud architecture  
+  - Solar power integration & optimization  
+  - Cybersecurity incidents & risk assessment (PDCA, matrices, mitigation)  
+  - Research writing & academic project proposals  
+- ⚡ Fun fact: I like turning complex technical topics into clear reports and diagrams 😄
+
+---
+
+## 🛠️ Skills & Interests
+
+### ☁️ Cloud / Edge Computing
+- Cloud-only vs Cloud–Edge Hybrid Models
+- Edge + Fog + Cloud architectures
+- IoT + real-time decision systems
+
+### 🔐 Cybersecurity
+- Incident analysis (2024 breaches)
+- Risk assessment matrices
+- Preventive controls & mitigation strategies
+- Secure development awareness
+
+### 📊 Data & Decision Making
+- Data collection planning
+- Predictions for long-term decision making
+- Optimization for energy usage & power grid balancing
+
+---
+
+## 📂 Featured Project Areas
+
+### 🔹 Edge–Fog–Cloud Smart Grid Optimization
+📌 Solar power integration into the main grid with predictions and long-term decision support.
+
+### 🔹 Cybersecurity Incident Report (2024)
+📌 Full report writing with risk matrix, CVE analysis, PDCA mitigation strategy.
+
+### 🔹 Comparative Research: Cloud-only vs Cloud–Edge Hybrid
+📌 Academic research document comparing models, trade-offs, and real-world use cases.
+
+---
+
+## 📫 Contact
+
+- Email: **againdika@gmail.com**
+- LinkedIn: **-**
+- GitHub: **https://github.com/againdika**
+
+---
+
+⭐ Thanks for visiting my profile!
