@@ -56,7 +56,7 @@ I enjoy building research-based solutions, writing structured technical reports,
 ## 📫 Contact
 
 - Email: **againdika@gmail.com**
-- LinkedIn: **-**
+- Catch me @ YT: **www.youtube.com/@ITClassRoom**
 - GitHub: **https://github.com/againdika**
 
 ---
