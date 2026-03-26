@@ -1,6 +1,6 @@
 # Hi 👋 I'm Aruna
 
-🚀 I’m an **IT / Computing enthusiast** focused on **Edge–Fog–Cloud systems**, **cybersecurity**, and **data-driven decision making**.
+🚀 I’m an **IT / Computing enthusiast** focused on **cybersecurity**, and **data-driven decision making**.
 
 I enjoy building research-based solutions, writing structured technical reports, and working on real-world technology problems like **smart energy management**, **risk mitigation**, and **secure system design**.
 
@@ -8,12 +8,13 @@ I enjoy building research-based solutions, writing structured technical reports,
 
 ## 👨‍💻 About Me
 
-- 🔭 Currently working on: ** Networking | Network Security | Edge + Fog + Cloud based smart systems**
+- 🔭 Currently working on: **Networking | Network Security | Edge + Fog + Cloud based smart systems**
 - 🌱 Currently learning: **Cybersecurity, risk assessment, and secure design**
 - 📌 Interested in: **Cloud computing, edge intelligence, IoT systems, and incident analysis**
-- 💬 Ask me about:  
+- 💬 Ask me about:
+  - Networking
+  - Network Security
   - Edge–Fog–Cloud architecture  
-  - Solar power integration & optimization  
   - Cybersecurity incidents & risk assessment (PDCA, matrices, mitigation)  
   - Research writing & academic project proposals  
 - ⚡ Fun fact: I like turning complex technical topics into clear reports and diagrams 😄
@@ -26,6 +27,12 @@ I enjoy building research-based solutions, writing structured technical reports,
 - Cloud-only vs Cloud–Edge Hybrid Models
 - Edge + Fog + Cloud architectures
 - IoT + real-time decision systems
+
+### 🔐 Networking
+- Networking
+- Subnetworking
+- Preventive controls & mitigation strategies
+- Secure development awareness
 
 ### 🔐 Cybersecurity
 - Incident analysis (2024 breaches)
