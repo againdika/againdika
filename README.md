@@ -8,7 +8,7 @@ I enjoy building research-based solutions, writing structured technical reports,
 
 ## 👨‍💻 About Me
 
-- 🔭 Currently working on: **Edge + Fog + Cloud based smart systems**
+- 🔭 Currently working on: ** Networking | Network Security | Edge + Fog + Cloud based smart systems**
 - 🌱 Currently learning: **Cybersecurity, risk assessment, and secure design**
 - 📌 Interested in: **Cloud computing, edge intelligence, IoT systems, and incident analysis**
 - 💬 Ask me about:  
