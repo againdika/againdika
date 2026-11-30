@@ -68,4 +68,4 @@ I enjoy building research-based solutions, writing structured technical reports,
 
 ---
 
-⭐ Thanks for visiting my profile!
+⭐ Thanks for visiting my profile.!
